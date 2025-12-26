@@ -1,0 +1,269 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+body {
+    background: #0f172a;
+    color: #e5e7eb;
+    line-height: 1.6;
+}
+header {
+    background: linear-gradient(135deg, #1e293b, #020617);
+    padding-bottom: 32px;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 16px 32px;
+}
+nav button {
+    background: #22c55e;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+nav button a {
+    color: #022c22;
+    text-decoration: none;
+    font-weight: 600;
+}
+main {
+    padding: 32px;
+}
+#container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+.card {
+    background: #020617;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+.card h2 {
+    font-size: 19px;
+    margin-bottom: 10px;
+    color: #38bdf8;
+}
+.card p {
+    font-size: 15px;
+    color: #cbd5f5;
+    margin-bottom: 16px;
+}
+.card h4 {
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #94a3b8;
+}
+.card button {
+    margin-top: 16px;
+    background: transparent;
+    border: 1px solid #38bdf8;
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+.card button a {
+    text-decoration: none;
+    color: #38bdf8;
+    font-size: 14px;
+}
+.card button:hover {
+    background: #38bdf8;
+}
+.card button:hover a {
+    color: #020617;
+}
+form {
+    max-width: 500px;
+    margin: 32px auto;
+    background: #020617;
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+form input,
+form textarea,
+form select {
+    width: 100%;
+    margin-bottom: 16px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background: #0f172a;
+    color: #e5e7eb;
+}
+form button {
+    width: 100%;
+    padding: 12px;
+    background: #22c55e;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.post-card {
+    max-width: 800px;
+    margin: 40px auto;
+    background: #020617;
+    border-radius: 20px;
+    padding: 32px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+    text-align: center;
+}
+
+.post-card #title {
+    font-size: 32px;
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+.post-card #body {
+    font-size: 16px;
+    color: #cbd5f5;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+
+.post-card #likes, 
+.post-card #author {
+    color: #22c55e;
+}
+
+.post-card #tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.post-card #comments {
+    margin-top: 20px;
+}
+
+.post-card .comment {
+    background: #0f172a;
+    padding: 12px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+    color: #cbd5f5;
+    text-align: center;
+}
+
+.post-card button {
+    margin-top: 16px;
+    background: #22c55e;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    color: #020617;
+    margin-right: 12px;
+}
+
+#info {
+    max-width: 500px;
+    margin: 40px auto;
+    background: #020617;
+    padding: 32px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+#info input[type="text"],
+#info textarea,
+#info select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: #0f172a;
+    color: #e5e7eb;
+    font-size: 16px;
+}
+
+#info input[type="submit"] {
+    background: #22c55e;
+    color: #020617;
+    font-weight: bold;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#editPost {
+    max-width: 500px;
+    margin: 40px auto;
+    background: #020617;
+    padding: 32px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+    display: flex;
+    flex-direction: column;
+    gap: 16px; 
+}
+#editPost h1 {
+    text-align: center;
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+#editPost label {
+    color: #94a3b8;
+    font-weight: 600;
+}
+#editPost input[type="text"],
+#editPost textarea,
+#editPost select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: #0f172a;
+    color: #e5e7eb;
+    font-size: 16px;
+}
+#editPost textarea , #info textarea {
+    height: 150px;
+}
+
+#editPost button {
+    background: #22c55e;
+    color: #020617;
+    font-weight: bold;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+#editPost button:hover ,
+#info input[type="submit"]:hover,
+.post-card button:hover ,
+nav button:hover,
+form button:hover {
+    background: #16a34a;
+}
+

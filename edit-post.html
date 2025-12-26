@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <title>Edit Post</title>
+</head>
+<body>
+    <h1>Edit Post</h1>
+    <form id="editPost">
+        <label for="title">Title :</label>
+        <input type="text" id="title" required>
+        <label for="body">Body :</label>
+        <textarea id="body" rows="5" required></textarea>
+        <label for="tags">Note :</label>
+        <input type="text" id="tags">
+        <label for="userId">User :</label>
+        <select id="userId" required>
+            <option value="">Select user</option>
+        </select>
+        <button type="submit">Update Post</button>
+    </form>
+    <script src="./assets/js/editePost.js"></script>
+</body>
+</html>
